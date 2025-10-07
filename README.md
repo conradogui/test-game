@@ -35,6 +35,6 @@ Abra o arquivo `index.html` no navegador.
 - Animação de movimento das peças
 - Placar e histórico de partidas
 
-### Roadmap sugerido
+### Motivação
 - Fiz esse mini game com a intenção de trerinar conceitos básicos de lógicas usadas no dia a dia
 ---
