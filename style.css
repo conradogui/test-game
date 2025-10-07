@@ -1,12 +1,47 @@
-  table {
-    border-collapse: collapse;
-    margin: 20px;
-  }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+    margin: 0;
+    padding: 16px;
+    background: #f7f7fb;
+    color: #111827;
+}
 
-  td {
-    border: 1px solid black;
-    width: 60px;
-    height: 60px;
+h1 { margin: 0 0 12px 0; font-size: 24px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px;
+}
+
+td {
+    border: 1px solid #e5e7eb;
+    width: 56px;
+    height: 56px;
     text-align: center;
     vertical-align: middle;
-  }
+    color: #374151;
+    background: #fff;
+}
+
+.token {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+}
+.token--p1 { background: #2563eb; }
+.token--p2 { background: #10b981; }
+
+.stack { display: inline-flex; gap: 6px; }
+
+
