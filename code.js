@@ -4,6 +4,7 @@ const inputJogadorDois = document.getElementById("second-player")
 
 const vez = document.getElementById("vez")
 const start = document.getElementById("beggin")
+const diceImg = document.getElementById("dice-img")
 
 // estado do jogo
 let jogoIniciado = false
@@ -25,6 +26,7 @@ for(let i = 2; i < 19; i++) {
         arrDireita.push(dados[i])
     }
 }
+arrDireita.reverse()
 
 const arrMeio = []
 for(let i = 19; i < 31; i++) {
@@ -52,6 +54,19 @@ const acoes = [
 //gera um numero aleatorio de 1 a 6
 const dado = () => {
     return Math.floor(Math.random() * 6) + 1
+}
+
+//atualiza a imagem do dado
+const atualizarDado = (numero) => {
+    const diceNames = {
+        1: "one",
+        2: "two",
+        3: "three",
+        4: "four",
+        5: "five",
+        6: "six"
+    }
+    diceImg.src = `assets/dice-six-faces-${diceNames[numero]}.png`
 }
 
 //definir status do usuário (em qual casa ele ta, pontuação, etc)
@@ -107,14 +122,14 @@ const atualizarVez = () => {
 
 const verificarVitoria = () => {
     const ultimaCasaIndex = arrEmOrdem.length - 1
-    if(user1.posicao >= ultimaCasaIndex) {
+    if(user1.posicao > ultimaCasaIndex) {
         user1.posicao = ultimaCasaIndex
         atualizarTabuleiro()
         alert(`${user1.nome} venceu!`)
         reiniciarJogo()
         return true
     }
-    if(user2.posicao >= ultimaCasaIndex) {
+    if(user2.posicao > ultimaCasaIndex) {
         user2.posicao = ultimaCasaIndex
         atualizarTabuleiro()
         alert(`${user2.nome} venceu!`)
@@ -137,6 +152,7 @@ const reiniciarJogo = () => {
 const jogarTurno = () => {
     if(!jogoIniciado) return
     const valorDado = dado()
+    atualizarDado(valorDado)
     const jogador = jogadorAtual === 1 ? user1 : user2
     jogador.posicao += valorDado
 

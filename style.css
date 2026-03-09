@@ -44,4 +44,22 @@ td {
 
 .stack { display: inline-flex; gap: 6px; }
 
+.dice-container {
+    margin-bottom: 16px;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 4px;
+}
+
+.dice-image {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
 

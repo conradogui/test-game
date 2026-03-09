@@ -36,5 +36,11 @@ Abra o arquivo `index.html` no navegador.
 - Placar e histórico de partidas
 
 ### Motivação
-- Fiz esse mini game com a intenção de trerinar conceitos básicos de lógicas usadas no dia a dia
+- Fiz esse mini game com a intenção de treinar conceitos básicos de lógicas usadas no dia a dia
 ---
+
+### Changelogs 1.1 (commit de jojoaguiar)
+- Adicionada a imagem de um dado, que muda dinamicamente de acordo com o numero aleatorio rolado.
+- Corrigido texto corrompido na função `reiniciarJogo()`
+- Jogadores voltavam verticalmente ao final → Invertida coluna direita com `arrDireita.reverse()` para padrão de serpentina
+- Mensagem de vitória aparecia cedo demais → Alterada condição de `>=` para `>` na verificação de vitória (porem eu voltei atras e ainda está buggado, não sei como consertar e quando eu tentei isso + outra coisa o codigo quebrou).
